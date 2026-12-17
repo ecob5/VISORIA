@@ -25,4 +25,11 @@ Use GET /inspections/{inspection_id} to compare the reports.
 Stop Uvicorn with Ctrl+C and run `docker compose down` to keep the volume.
 
 See [architecture](ARCHITECTURE.md), [roadmap](ROADMAP.md) and [development](CONTRIBUTING.md).
-No distribution license has been selected.
+
+## Author and copyright
+
+VISORIA is a project by **Enzo Cristopher Oliveira Bittencourt**.
+
+Copyright © 2026 Enzo Cristopher Oliveira Bittencourt. All rights reserved.
+This repository is public for portfolio and demonstration purposes.
+See [LICENSE](LICENSE) for terms of use.
