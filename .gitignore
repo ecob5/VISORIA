@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+.*_cache/
+data/
+datasets/
+weights/
+*.pt
+*.onnx
+*.jpg
+*.png
+*.mp4
+*.jpeg
+*.webp
+*.db

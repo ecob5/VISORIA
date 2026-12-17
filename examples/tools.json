@@ -1,0 +1,92 @@
+{
+  "product": {
+    "name": "Maleta de ferramentas"
+  },
+  "recipe": {
+    "name": "tools",
+    "total": {
+      "minimum": 3,
+      "maximum": 4
+    },
+    "classes": {
+      "hammer": {
+        "minimum": 1,
+        "maximum": 1
+      },
+      "pliers": {
+        "minimum": 1,
+        "maximum": 1
+      },
+      "bit": {
+        "minimum": 1,
+        "maximum": 2
+      }
+    },
+    "regions": {
+      "hammer": {
+        "left": 0,
+        "right": 0.3333333333333333,
+        "top": 0,
+        "bottom": 1
+      },
+      "pliers": {
+        "left": 0.3333333333333333,
+        "right": 0.6666666666666666,
+        "top": 0,
+        "bottom": 1
+      },
+      "bit": {
+        "left": 0.6666666666666666,
+        "right": 1,
+        "top": 0,
+        "bottom": 1
+      }
+    },
+    "min_confidence": 0.8
+  },
+  "fixture": {
+    "status": "ok",
+    "detections": [
+      {
+        "label": "hammer",
+        "confidence": 0.95,
+        "box": {
+          "left": 0.05,
+          "right": 0.2833333333333333,
+          "top": 0.05,
+          "bottom": 0.25
+        }
+      },
+      {
+        "label": "pliers",
+        "confidence": 0.95,
+        "box": {
+          "left": 0.3833333333333333,
+          "right": 0.6166666666666666,
+          "top": 0.05,
+          "bottom": 0.25
+        }
+      },
+      {
+        "label": "bit",
+        "confidence": 0.95,
+        "box": {
+          "left": 0.7166666666666667,
+          "right": 0.95,
+          "top": 0.05,
+          "bottom": 0.25
+        }
+      },
+      {
+        "label": "bit",
+        "confidence": 0.95,
+        "box": {
+          "left": 0.7166666666666667,
+          "right": 0.95,
+          "top": 0.35,
+          "bottom": 0.55
+        }
+      }
+    ]
+  }
+}

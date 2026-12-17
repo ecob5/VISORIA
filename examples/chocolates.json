@@ -1,0 +1,182 @@
+{
+  "product": {
+    "name": "Caixa de bombons"
+  },
+  "recipe": {
+    "name": "chocolates",
+    "total": {
+      "minimum": 12,
+      "maximum": 12
+    },
+    "classes": {
+      "milk": {
+        "minimum": 3,
+        "maximum": 3
+      },
+      "white": {
+        "minimum": 3,
+        "maximum": 3
+      },
+      "dark": {
+        "minimum": 3,
+        "maximum": 3
+      },
+      "nut": {
+        "minimum": 3,
+        "maximum": 3
+      }
+    },
+    "regions": {
+      "milk": {
+        "left": 0,
+        "right": 0.25,
+        "top": 0,
+        "bottom": 1
+      },
+      "white": {
+        "left": 0.25,
+        "right": 0.5,
+        "top": 0,
+        "bottom": 1
+      },
+      "dark": {
+        "left": 0.5,
+        "right": 0.75,
+        "top": 0,
+        "bottom": 1
+      },
+      "nut": {
+        "left": 0.75,
+        "right": 1,
+        "top": 0,
+        "bottom": 1
+      }
+    },
+    "min_confidence": 0.9
+  },
+  "fixture": {
+    "status": "ok",
+    "detections": [
+      {
+        "label": "milk",
+        "confidence": 0.95,
+        "box": {
+          "left": 0.05,
+          "right": 0.2,
+          "top": 0.05,
+          "bottom": 0.25
+        }
+      },
+      {
+        "label": "milk",
+        "confidence": 0.95,
+        "box": {
+          "left": 0.05,
+          "right": 0.2,
+          "top": 0.35,
+          "bottom": 0.55
+        }
+      },
+      {
+        "label": "milk",
+        "confidence": 0.95,
+        "box": {
+          "left": 0.05,
+          "right": 0.2,
+          "top": 0.65,
+          "bottom": 0.85
+        }
+      },
+      {
+        "label": "white",
+        "confidence": 0.95,
+        "box": {
+          "left": 0.3,
+          "right": 0.45,
+          "top": 0.05,
+          "bottom": 0.25
+        }
+      },
+      {
+        "label": "white",
+        "confidence": 0.95,
+        "box": {
+          "left": 0.3,
+          "right": 0.45,
+          "top": 0.35,
+          "bottom": 0.55
+        }
+      },
+      {
+        "label": "white",
+        "confidence": 0.95,
+        "box": {
+          "left": 0.3,
+          "right": 0.45,
+          "top": 0.65,
+          "bottom": 0.85
+        }
+      },
+      {
+        "label": "dark",
+        "confidence": 0.95,
+        "box": {
+          "left": 0.55,
+          "right": 0.7,
+          "top": 0.05,
+          "bottom": 0.25
+        }
+      },
+      {
+        "label": "dark",
+        "confidence": 0.95,
+        "box": {
+          "left": 0.55,
+          "right": 0.7,
+          "top": 0.35,
+          "bottom": 0.55
+        }
+      },
+      {
+        "label": "dark",
+        "confidence": 0.95,
+        "box": {
+          "left": 0.55,
+          "right": 0.7,
+          "top": 0.65,
+          "bottom": 0.85
+        }
+      },
+      {
+        "label": "nut",
+        "confidence": 0.95,
+        "box": {
+          "left": 0.8,
+          "right": 0.95,
+          "top": 0.05,
+          "bottom": 0.25
+        }
+      },
+      {
+        "label": "nut",
+        "confidence": 0.95,
+        "box": {
+          "left": 0.8,
+          "right": 0.95,
+          "top": 0.35,
+          "bottom": 0.55
+        }
+      },
+      {
+        "label": "nut",
+        "confidence": 0.95,
+        "box": {
+          "left": 0.8,
+          "right": 0.95,
+          "top": 0.65,
+          "bottom": 0.85
+        }
+      }
+    ]
+  }
+}
